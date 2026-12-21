@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 基于SpringBoot的人事管理系统**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E4%BA%BA%E4%BA%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E4%BA%BA%E4%BA%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/05.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/05.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -21,7 +20,7 @@
 <h2>技术架构</h2>
 <h3>总体架构设计</h3>
 <p>系统采用经典的前后端分离架构。前端负责页面渲染与用户交互，后端提供RESTful API接口服务，两者通过HTTP协议进行数据通信。</p>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E4%BA%BA%E4%BA%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <h3>核心技术选型理由</h3>
 <ol>
 <li><strong>后端框架 Spring Boot</strong>：作为核心容器，利用其自动配置和起步依赖特性，简化了XML配置，快速构建微服务或单体应用基础，具备强大的生态整合能力。</li>
@@ -224,28 +223,20 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>前台-首页</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E4%BA%BA%E4%BA%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="前台-首页"></a></p>
+<p><img src="images/02.jpg" alt="前台-首页"></p>
 <h4>前台-登录</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E4%BA%BA%E4%BA%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="前台-登录"></a></p>
+<p><img src="images/03.jpg" alt="前台-登录"></p>
 <h4>前台-用户注册</h4>
-<p><a href="https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E4%BA%BA%E4%BA%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="前台-用户注册"></a></p>
+<p><img src="images/04.jpg" alt="前台-用户注册"></p>
 <h3>后台管理端</h3>
 <h4>后台-操作日志</h4>
-<p></p>
 <h4>后台-打卡信息</h4>
-<p></p>
 <h4>后台-登录页</h4>
-<p></p>
 <h4>后台-工作记录</h4>
-<p></p>
 <h4>后台-绩效考核</h4>
-<p></p>
 <h4>后台-培训信息</h4>
-<p></p>
 <h4>页面-首页</h4>
-<p></p>
 <h4>后台-员工</h4>
-<p></p>
 
 ---
 
@@ -254,9 +245,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 基于SpringBoot的人事管理系统 |
-| 运行截图 | 本文 4 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E4%BA%BA%E4%BA%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F?utm_source=github](https://geekcode.top/archives/%E5%9F%BA%E4%BA%8ESpringBoot%E7%9A%84%E4%BA%BA%E4%BA%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 4 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
